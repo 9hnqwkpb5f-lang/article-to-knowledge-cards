@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knowledge Cards"
+  short_description: "Turn articles into concise knowledge cards"
+  default_prompt: "Use $make-knowledge-cards to turn this article or Markdown/TXT file into source-faithful knowledge cards."
